@@ -1,3 +1,21 @@
+2026-11-30:
+
+  - |
+    Version [v2026.09](https://github.com/icann/rst-test-specs/releases/tag/v2026.09):
+
+  - Allow optional file uploads to be nullable
+    ([#256](https://github.com/icann/rst-test-specs/issues/256)).
+
+  - Use Zonemaster v2026.1.2
+    ([#272](https://github.com/icann/rst-test-specs/issues/272)).
+
+  - Add min/max length restriction on entries in
+    [`epp.registeredContacts`](#Input-Parameter-epp.registeredContacts)
+    ([#289](https://github.com/icann/rst-test-specs/issues/289)).
+
+  - Add `ZONEMASTER_CLI_VERSION` to `.env`
+    ([#287](https://github.com/icann/rst-test-specs/issues/287)).
+
 2026-10-07:
 
   - |
