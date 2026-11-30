@@ -59,8 +59,13 @@ sub check_spec {
 sub check_plan {
     my $plan = shift;
     my @suites = $plan->suites;
-
     warn(sprintf("Plan '%s' has no test suites defined", $plan->id)) unless (scalar(@suites) > 0);
+
+    foreach my $suite (@{$plan->{q{Test-Suites}}}) {
+        if (!exists($spec->spec->{q{Test-Suites}}->{$suite})) {
+            warn(sprintf("Plan '%s' references non-existent suite '%s'", $plan->id, $suite));
+        }
+    }
 }
 
 sub check_suite {

@@ -149,7 +149,6 @@ SRSGatewayTest:
     TP_PASSFAIL
   Test-Suites:
     - StandardSRSGateway
-    - SRSGatewayIntegrationTest
 
 MainRSPEvaluationTest:
   Order: 170
