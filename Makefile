@@ -74,4 +74,4 @@ pages: rdapct-config
 
 clean:
 	@echo Cleaning up...
-	@rm -rf tmp zonemaster _site tmp rst_dns.json rst_dnssec.json rst-test-specs.html rst-test-specs.json rst-test-specs.yaml rdapct_config*.json releases.md releases.json
+	@rm -rf tmp zonemaster _site tmp rst.json rst_dns.json rst_dnssec.json rst-test-specs.html rst-test-specs.json rst-test-specs.yaml rdapct_config*.json releases.md releases.json
